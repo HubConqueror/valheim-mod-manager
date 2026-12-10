@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hubconqueror.github.io/valheim-mod-manager/sitemap.xml

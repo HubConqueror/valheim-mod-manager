@@ -1,0 +1,16 @@
+valheim
+valheim-windows
+valheim-offline
+valheim-tool
+valheim-mod-windows
+valheim-mod-offline
+valheim-mod-tool
+mod-manager
+bepinex
+modding
+load-order
+valheim-save-editor
+valheim-config-editor
+valheim-profile-manager
+valheim-mod-manager
+valheim-mod-manager-windows
